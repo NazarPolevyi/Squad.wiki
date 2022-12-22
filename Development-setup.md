@@ -24,7 +24,8 @@ Install this tools for better developing experience:
 
 ## Run develop
 
-- Start all required services. Run ``[WebAdvertisements.AdvertApi](https://github.com/NazarPolevyi/Squad/tree/master/WebAdvertisements.AdvertApi.Models)``
-- Run API server in ``VisualStudio`` or with console ``dotnet run --project PostOffice.API``
-- Run SmsSender service in ``VisualStudio`` or with console ``func start``
-- Run Angular server with console ``npm run start``
+# Start all required services. 
+- Run [WebAdvertisements.AdvertApi] (https://github.com/NazarPolevyi/Squad/tree/master/WebAdvertisements.AdvertApi.Models)`
+- Run [WebAdvertisements.SearchApi](https://github.com/NazarPolevyi/Squad/tree/master/WebAdvertisements.SearchApi)
+- Run [WebAdvertisements.SearchWorker](https://github.com/NazarPolevyi/Squad/tree/master/WebAdvertisements.SearchWorker)
+- Run [WebAdvertisements.Web](https://github.com/NazarPolevyi/Squad/tree/master/WebAdvertisements.Web)
