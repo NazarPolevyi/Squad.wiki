@@ -1,14 +1,14 @@
-# Welcome to the PostOffice wiki!
+# Welcome to the Web Advertisement wiki!
 
-This project is online implementation of post office.
+The essence of the project is a web advertising system that helps you configure advertising your business.
 
-It will be very useful for office employees and for clients. Why? Okay, the employees can easily manage orders and change their location progress, so clients can check this information by TTN order number and be aware of order status.
+A system was developed to allow allow single users
+post announcements about of some kinds of advertising they are willing to provide, and
+others to view already existing offers for the provision of advertising services.
 
-The system also notifies clients by sms with TTN number when order was created, so clients always have information about order and their are no needs to communicate with employees out of the system (by phone or some other way).
-
-<p align="center">
-    <img alt="Module dependencies" src="https://raw.githubusercontent.com/iamprovidence/PostOffice/develop/docs/images/data-model-diagram.png" />
-</p>
+The system is using the concepts of building microservices
+systems, and the use of ready-made microservices provided by the service cloud
+AWS.
 
 ## Navigation
 
