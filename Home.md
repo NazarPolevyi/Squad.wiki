@@ -19,5 +19,23 @@ These are the main sections in the wiki that you can always access from the side
 ### Getting started 
 Information about setting up your development environment.
 
+### Architecture
+Architecture diagram and overview.
+
 ### Conventions
 Information to help you contribute to this project.
+
+### Deployment diagram
+Deployment diagram schema.
+
+### Development setup
+How to setup a project.
+
+### Functional requirements
+Functional requirements of this project.
+
+### Sequence diagram
+Sequence schema.
+
+### Use case diagram
+Use case schema.
