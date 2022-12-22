@@ -3,7 +3,7 @@
 
 This page contains all functional requirements of this project. They describe how our system should work and behave, so these requirements are very important and must be implemented in full.
 
-## The Employee Functional Requirements
+## The user Functional Requirements
 
 | No. | Functional Requirement Description |
 | ------ | ------ |
